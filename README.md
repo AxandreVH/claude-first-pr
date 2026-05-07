@@ -2,14 +2,14 @@
 
 A project for shipping my first pull request with Claude.
 
-## Geting Started
+## Getting Started
 
-Clone the repo and exlpore the files.
+Clone the repo and explore the files.
 
 ## Features
 
 - Simple and clean structure
-- Easy to contribut to
+- Easy to contribute to
 
 ## License
 
